@@ -6,56 +6,61 @@
 
 <header>
     <div class="header-container">
-        <div class="logo-section">
-            <a href="/" class="brand-link">mauriciojc.com </a>
+        <div class="header-part-1">
+            <div class="logo-section">
+                <a href="/" class="website-name-link">mauriciojc.com </a>
+            </div>
+
+            <div class="social-icons">
+                <a
+                    href="https://www.linkedin.com/in/mauriciojc/"
+                    aria-label="LinkedIn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <LinkedInLogo />
+                </a>
+                <a
+                    href="https://www.youtube.com/@mautematicas"
+                    aria-label="YouTube"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <YouTubeLogo />
+                </a>
+                <a
+                    href="https://wa.me/593984029541"
+                    aria-label="WhatsApp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <WhatsAppLogo />
+                </a>
+            </div>
         </div>
 
-        <nav class="nav-menu">
-            <a href="/">Inicio</a>
-            <a href="/blog">Blog</a>
-            <a href="/blog/meditacion">Meditación</a>
-            <a href="/blog/recomendaciones">Recomendaciones</a>
-            <a href="/blog/foto">Fotografía</a>
-            <a href="/#contacto">Contacto</a>
-        </nav>
-
-        <div class="social-icons">
-            <a
-                href="https://www.linkedin.com/in/mauriciojc/"
-                aria-label="LinkedIn"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <LinkedInLogo />
-            </a>
-            <a
-                href="https://www.youtube.com/@mautematicas"
-                aria-label="YouTube"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <YouTubeLogo />
-            </a>
-            <a
-                href="https://wa.me/593984029541"
-                aria-label="WhatsApp"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <WhatsAppLogo />
-            </a>
+        <div class="header-part-2">
+            <nav class="nav-menu">
+                <a class="nav-item" href="/">Inicio</a>
+                <a class="nav-item" href="/blog">Blog</a>
+                <a class="nav-item" href="/blog/meditacion">Meditación</a>
+                <a class="nav-item" href="/blog/recomendaciones"
+                    >Recomendaciones</a
+                >
+                <a class="nav-item" href="/blog/foto">Fotografía</a>
+                <a class="nav-item" href="/#contacto">Contacto</a>
+            </nav>
         </div>
     </div>
 </header>
 
 <style>
     header {
-        position: fixed;
+        position: sticky;
         top: 0;
         left: 0;
         width: 100%;
         background-color: #104239;
-        /* border-bottom: 1px solid #2a2829; */
         z-index: 1000;
         color: #d7d7ea;
     }
@@ -63,32 +68,40 @@
     .header-container {
         max-width: 1200px;
         margin: 0 auto;
-        padding: 0.8rem 1.6rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        /* padding: 0.8rem 1.6rem; */
+        /* justify-content: space-between; */
+        /* align-items: center; */
+        /* flex-wrap: wrap; */
+    }
+
+    .header-part-1 {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 2rem;
     }
 
-    .brand-link {
+    .website-name-link {
         display: inline-block;
-        line-height: 0;
+    }
+
+    .social-icons {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
     }
 
     .nav-menu {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
-        justify-content: flex-start;
+        justify-content: center;
         align-items: center;
-        gap: 1rem;
+        gap: 0rem;
     }
-
-    .social-icons {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
+    .nav-item {
+        padding: 0.4rem;
     }
 </style>
