@@ -2,7 +2,11 @@
     <div class="footer-container">
         <div class="footer-col">
             <h3>Mauriciojc</h3>
-            <p>Blog personal</p>
+            <div class="footer-menu">
+                <p>Blog personal</p>
+                <p>Desarrollo Web por mi, puedes ver mis servicios web en:</p>
+                <a href="/des-web">Desarrollo Web</a>
+            </div>
         </div>
         <div class="footer-col">
             <h3>Menú Completo</h3>
@@ -43,6 +47,8 @@
         flex-direction: row;
         justify-content: space-between;
         flex-wrap: wrap;
+        gap: 0.8rem;
+        padding: 2.4rem;
     }
 
     .footer-col {
@@ -56,5 +62,8 @@
         flex-direction: column;
         justify-content: flex-start;
         gap: 0.2rem;
+    }
+    a:hover {
+        color: #c7edf9;
     }
 </style>

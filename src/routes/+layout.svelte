@@ -63,10 +63,6 @@
         color: #ffffff;
         text-decoration: none;
     }
-    a:hover {
-        color: #33bdeb;
-        background-color: #56394D;
-    }
     
     :global(img) {
         max-width: 100%;

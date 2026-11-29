@@ -70,11 +70,6 @@
         margin: 0 auto;
         display: flex;
         flex-direction: column;
-        gap: 0.8rem;
-        /* padding: 0.8rem 1.6rem; */
-        /* justify-content: space-between; */
-        /* align-items: center; */
-        /* flex-wrap: wrap; */
     }
 
     .header-part-1 {
@@ -94,7 +89,7 @@
     .social-icons {
         display: flex;
         align-items: center;
-        gap: 0.4rem;
+        gap: 0.8rem;
     }
 
     .nav-menu {
@@ -107,5 +102,8 @@
     }
     .nav-item {
         padding: 0.4rem 0rem 0.4rem 0.4rem;
+    }
+    a:hover {
+        color: #c7edf9;
     }
 </style>
