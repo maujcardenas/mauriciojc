@@ -1,5 +1,5 @@
 <footer>
-    <div class="footer-container grid">
+    <div class="footer-container">
         <div class="footer-col">
             <h3>Mauriciojc</h3>
             <p>Blog personal</p>
@@ -8,13 +8,13 @@
             <h3>Menú Completo</h3>
             <div class="footer-menu">
                 <a href="/">Inicio</a>
-                <a href="/#materias">Materias</a>
-                <a href="/#testimonios">Testimonios</a>
-                <a href="/#servicios">Servicios</a>
-                <a href="/tutorias">Tutorias</a>
-                <a href="/cursos">Cursos</a>
                 <a href="/blog">Blog</a>
-                <a href="/#contacto">Contacto</a>
+                <a href="/blog/meditacion">Meditación</a>
+                <a href="/blog/recomendaciones">Recomendaciones</a>
+                <a href="/blog/foto">Fotografía</a>
+                <a href="/des-web">Desarrollo Web</a>
+                <a href="hptts://mautematicas.com">Mautematicas</a>
+                <a href="/#contact">Contacto</a>
             </div>
         </div>
         <div class="footer-col">
@@ -34,16 +34,27 @@
         width: 100%;
         background-color: #104239;
         z-index: 1000;
-        color: #d7d7ea;
+        color: #fff;
     }
     .footer-container {
         max-width: 1200px;
         margin: 0 auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
     }
 
     .footer-col {
         display: flex;
         flex-direction: column;
-        gap: 0.8rem;
+        gap: 0.4rem;
+    }
+
+    .footer-menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 0.2rem;
     }
 </style>

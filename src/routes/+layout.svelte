@@ -65,6 +65,7 @@
     }
     a:hover {
         color: #33bdeb;
+        background-color: #56394D;
     }
     
     :global(img) {

@@ -62,7 +62,7 @@
         width: 100%;
         background-color: #104239;
         z-index: 1000;
-        color: #d7d7ea;
+        color: #fff;
     }
 
     .header-container {
@@ -81,6 +81,10 @@
         display: flex;
         flex-direction: row;
         justify-content: space-between;
+        padding: 0.8rem;
+    }
+    .header-part-2 {
+        padding: 0.8rem;
     }
 
     .website-name-link {
@@ -90,18 +94,18 @@
     .social-icons {
         display: flex;
         align-items: center;
-        gap: 0.8rem;
+        gap: 0.4rem;
     }
 
     .nav-menu {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
-        justify-content: center;
+        justify-content: flex-start;
         align-items: center;
         gap: 0rem;
     }
     .nav-item {
-        padding: 0.4rem;
+        padding: 0.4rem 0rem 0.4rem 0.4rem;
     }
 </style>
