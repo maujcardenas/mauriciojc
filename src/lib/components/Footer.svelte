@@ -47,7 +47,7 @@
         flex-direction: row;
         justify-content: space-between;
         flex-wrap: wrap;
-        gap: 0.8rem;
+        gap: 2rem;
         padding: 2.4rem;
     }
 
@@ -55,6 +55,7 @@
         display: flex;
         flex-direction: column;
         gap: 0.4rem;
+        flex: 1 1 0;
     }
 
     .footer-menu {
@@ -62,6 +63,9 @@
         flex-direction: column;
         justify-content: flex-start;
         gap: 0.2rem;
+    }
+    a {
+        text-decoration: underline;
     }
     a:hover {
         color: #c7edf9;
