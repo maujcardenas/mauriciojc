@@ -32,7 +32,7 @@
     }
     :global(.grid){
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(384px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
         gap: 2rem;
     }
     :global(.card) {
@@ -50,7 +50,7 @@
     }
 
     :global(h1){
-        font-size: 3.6rem;
+        font-size: 2.8rem;
     }
     :global(h2){
         font-size: 2.4rem;

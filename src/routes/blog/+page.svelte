@@ -29,21 +29,22 @@
 <div class="layout-container">
     <section>
         <h2 class="section-title">Blog</h2>
+        <div class="search-section card">
+            <h3>Búsqueda por texto:</h3>
 
-        <h3>Búsqueda por texto:</h3>
-        <input
-            type="text"
-            placeholder="Buscar palabras clave..."
-            bind:value={searchQuery}
-            class="input-field"
-        />
+            <input
+                type="text"
+                placeholder="Buscar palabras clave..."
+                bind:value={searchQuery}
+                class="input-field"
+            />
 
-        <div class="categories-selector">
             <h3>Filtra por Categoría:</h3>
+
             {#each categories as cat}
                 <button
                     type="button"
-                    class={selectedCategory === cat ? "pill" : "text-accent"}
+                    class={selectedCategory === cat ? "btn" : "text-accent"}
                     onclick={() => (selectedCategory = cat)}
                 >
                     {cat}
@@ -51,24 +52,13 @@
             {/each}
         </div>
 
-        <div class="grid-2">
+        <div class="grid">
             {#each filteredPosts as post}
                 <a href={`/blog/${post.slug}`} class="card card-link">
-                    <h3 class="post-title">
-                        {post.title}
-                    </h3>
-                    <div class="card card-start">
-                        <div class="pill">
-                            {post.category}
-                        </div>
-                        <div class="text-accent">
-                            {post.date}
-                        </div>
-                        <p class="post-description">
-                            {post.description}
-                        </p>
-                        <img src={post.image} alt={post.title} />
-                    </div>
+                    <img src={post.image} alt={post.title} />
+                    <h3 class="post-title">{post.title}</h3>
+                    <div class="text-accent">{post.category}</div>
+                    <p>{post.description}</p>
                 </a>
             {/each}
         </div>
@@ -84,26 +74,12 @@
 
     .input-field {
         flex: 1;
-        min-width: 200px;
+        min-width: 300px;
         padding: 0.5rem;
         border: 1px solid #2a2829;
         border-radius: 4px;
     }
-    .pill {
-        margin: 0.25rem 0rem 0.25rem 0.25rem;
-    }
-
     .card-link {
         text-decoration: none;
-    }
-
-    .post-title {
-        color: #000000;
-        margin: 0.5rem 0;
-    }
-
-    .post-description {
-        color: #2a2829;
-        font-size: 0.9rem;
     }
 </style>

@@ -3,8 +3,11 @@
         <div class="footer-col">
             <h3>Mauriciojc</h3>
             <div class="footer-menu">
-                <p>Blog personal</p>
-                <p>Desarrollo Web por mi, puedes ver mis servicios web en:</p>
+                <p>Blog personal.</p>
+                <p>
+                    Website desarrollado por mi con tecnología Svelte, puedes
+                    ver mis servicios web en:
+                </p>
                 <a href="/des-web">Desarrollo Web</a>
             </div>
         </div>
