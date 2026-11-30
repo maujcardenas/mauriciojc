@@ -37,7 +37,6 @@
     }
     :global(.card) {
         padding: 2rem 4rem;
-        background-color: #CFCFE2;
         overflow: hidden;
         max-width: 48rem;
         border-radius: 0.25rem;
@@ -72,7 +71,7 @@
 
     :global(.text-accent) {
         font-weight: bold;
-        color: #ff7a00; /* Replace with your preferred orange shade */
+        color:  #56394D; 
         flex: 0 0 100%; /* Forces it to take up the full width (new row) on mobile */
     }
 
