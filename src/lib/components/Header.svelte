@@ -84,6 +84,8 @@
 
     .website-name-link {
         display: inline-block;
+        font-size: 2.4rem;
+        font-weight: bold;
     }
 
     .social-icons {
