@@ -42,12 +42,13 @@
 
         <div class="grid">
             {#each filteredPosts as post}
-                <a href={`/blog/${post.slug}`} class="card card-link">
+                <div class="card">
                     <img class="blog-image" src={post.image} alt={post.title} />
                     <h3 class="post-title">{post.title}</h3>
                     <div class="text-accent">{post.category}</div>
                     <p>{post.description}</p>
-                </a>
+                    <a href={`/blog/${post.slug}`} class="btn">Leer más</a>
+                </div>
             {/each}
         </div>
     </section>
@@ -67,9 +68,6 @@
         border: 1px solid #2a2829;
         border-radius: 4px;
     }
-    .card-link {
-        text-decoration: none;
-    }
 
     .search-section {
         margin: 4rem 0rem;
@@ -79,7 +77,9 @@
         display: block;
         width: calc(100% + 8rem);
         max-width: none;
-        margin: -2rem -4rem 1.2rem -4rem;
+        margin: -2rem -4rem 4rem -4rem;
         height: auto;
+        object-fit: cover;
+        border-radius: 0rem;
     }
 </style>
