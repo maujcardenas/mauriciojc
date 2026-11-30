@@ -77,7 +77,7 @@
         display: block;
         width: calc(100% + 8rem);
         max-width: none;
-        margin: -2rem -4rem 4rem -4rem;
+        margin: -2rem -2rem 2rem -2rem;
         height: auto;
         object-fit: cover;
         border-radius: 0rem;

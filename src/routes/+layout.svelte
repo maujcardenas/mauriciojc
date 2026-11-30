@@ -36,7 +36,7 @@
         gap: 2rem;
     }
     :global(.card) {
-        padding: 2rem 4rem;
+        padding: 2rem;
         overflow: hidden;
         max-width: 48rem;
         border-radius: 0.25rem;

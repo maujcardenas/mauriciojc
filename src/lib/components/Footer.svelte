@@ -59,6 +59,7 @@
         flex-direction: column;
         gap: 0.4rem;
         flex: 1 1 0;
+        padding: 0rem 2rem;
     }
 
     .footer-menu {
