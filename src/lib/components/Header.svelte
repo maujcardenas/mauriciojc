@@ -84,7 +84,7 @@
 
     .website-name-link {
         display: inline-block;
-        font-size: 2.4rem;
+        font-size: 1.2rem;
         font-weight: bold;
     }
 
